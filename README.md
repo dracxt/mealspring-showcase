@@ -55,7 +55,7 @@ MealSpring is a commercial product, so its source code is private. This page cov
 **Backend (Firebase)**
 - Cloud Functions (TypeScript): entitlement and allowance checks, meal plan generation and validation, subscription webhooks
 - Firebase Auth and App Check on every request
-- Firestore holds only subscription state and request records; kitchen data never leaves the device
+- Firestore holds only subscription state and short-lived request records; kitchen data is stored on the device, and a meal plan request sends only what that plan needs
 
 **Payments**
 - RevenueCat with Google Play Billing on Android, Paddle on the web, with entitlements verified on the server
